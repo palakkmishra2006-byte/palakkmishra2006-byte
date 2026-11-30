@@ -1,4 +1,187 @@
+<div align="center">
 
+  <!-- Flourishing Pink & Rose Gradient Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF758F,35:FF2E93,75:C9184A,100:590D22&height=200&section=header&text=Palak%20Mishra&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20(AI)%20%7C%20AI%2FML%20%26%20Software%20Developer%20%7C%20Technical%20Head&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Flourishing Pink Header" />
+
+  <br/>
+
+  <!-- Animated Typing Banner in Vibrant Pink -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D94&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Palak+Mishra+%F0%9F%8C%B8;Building+AI%2FML%2C+Vision+%26+Privacy+Systems;Technical+Head+%40+Innosphere+%7C+Co-Founder+%40+Cyrus;Open+to+Remote+AI+%26+Software+Internships" alt="Typing SVG" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Pink & Rose Badges -->
+  <a href="https://bbdu.ac.in/">
+    <img src="https://img.shields.io/badge/B.Tech%20CSE%20(AI)-BBDU%2C%20Lucknow-FF2E93?style=for-the-badge&logo=google-scholar&logoColor=white" alt="BBDU CSE AI" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20Software-FF4D94?style=for-the-badge&logo=python&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/Remote%20Internships-Open-C9184A?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Internships" />
+
+  <br/><br/>
+
+  <!-- Pink Stats Counters -->
+  <img src="https://komarev.com/ghpvc/?username=palakkmishra2006-byte&color=ff4d94&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/palakkmishra2006-byte?style=flat-square&color=ff2e93&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
+
+</div>
+
+---
+
+## 🌸 About Me
+
+I am an undergraduate student pursuing **B.Tech in Computer Science & Engineering (Artificial Intelligence)** at **Babu Banarasi Das University, Lucknow**. I enjoy turning ideas into practical software, computer vision workflows, and privacy-aware tools with clean engineering and creative polish.
+
+- 🧠 **AI, ML & Computer Vision:** Python, PyTorch, TensorFlow, Keras, Scikit-Learn, OpenCV, MediaPipe, NumPy, Pandas, Seaborn.
+- 💻 **Software & Web Craft:** C, SQL, HTML, CSS, JavaScript, and interactive UI/3D experiments.
+- 🌱 **Leadership & Community:** **Technical Head** at **Innosphere Student Forum** (BBDU) and **Co-Founder** at **Cyrus Learning Hub**.
+- 🚀 **Currently Seeking:** Remote internships in **AI** and **Software Development**.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=py,c,js,html,css,mysql,sqlite,git,github,vscode,figma&theme=dark" alt="Tech Stack" />
+
+</div>
+
+---
+
+## ✨ Featured Projects
+
+<details>
+<summary><b>01. AG Agent</b> — <i>Voice-controlled Android assistant & phone monitoring utility</i></summary>
+
+<br/>
+
+| Stack | Core Capabilities | Highlights |
+| :--- | :--- | :--- |
+| Python, ADB, Speech Automation | Hands-free calling, app control, security alerts | Monitors phone actions and captures intruder-alert screenshots |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>02. Data-Shadow</b> — <i>Cybersecurity & active data-poisoning privacy project</i></summary>
+
+<br/>
+
+| Stack | Core Capabilities | Highlights |
+| :--- | :--- | :--- |
+| Python, ML & Privacy Techniques | Data piracy & tracking defense | Built to protect sensitive data against unauthorized collection and profiling |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>03. Kavach Edge & Jugaad Hub</b> — <i>Edge resilience & local service connection</i></summary>
+
+<br/>
+
+| Project | Domain | Summary |
+| :--- | :--- | :--- |
+| **Kavach Edge** | Edge / Applied Tech | Built as part of a broader portfolio of 20+ practical and experimental builds |
+| **Jugaad Hub** | Local Service Platform | Connects people locally to offer and access everyday services smoothly |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>04. AI Debate Coach, Finance Dashboard & Interactive Prototypes</b></summary>
+
+<br/>
+
+| Project | What It Does |
+| :--- | :--- |
+| **AI Debate Coach** | Conversational agent offering real-time argumentative feedback |
+| **Finance Dashboard** | Tracks transactions with an inbuilt calculator and visual expense/investment charts |
+| **3D Heart Calculator & Virtual Drum** | Creative interactive & visual prototypes |
+
+</details>
+
+---
+
+## 💼 Leadership & Experience
+
+- **Technical Head** — **Innosphere Student Forum**, Babu Banarasi Das University
+- **Co-Founder** — **Cyrus Learning Hub** (collaborative peer-learning & skill-building student community)
+- **Event Organizing Lead** — Lead organizer across **4+ university events**, including **Innvedx**, **Kalpanthon 2.0**, and **Tech Expo**
+
+---
+
+## 🏆 Highlights & Problem Solving
+
+| Milestone | Details |
+| :--- | :--- |
+| 🏆 **HackBio 2026 Winner** | Winner at HackBio 2026 (IIT Mandi) |
+| 🥈 **TECH EXPO 2026 (1st Runner-Up)** | Secured 1st Runner-Up at BBDU Tech Expo 2026 |
+| 🎯 **ETGen Hackathon 2026** | Semi-finalist |
+| ⚡ **20+ Hackathons & 20+ Certifications** | Active participant across hackathons and technical certifications |
+| 💻 **Competitive Coding** | **100+ problems** on LeetCode, **~150-day streak** on CodeSignal, consistent practice on GeeksforGeeks & Unstop |
+
+---
+
+## 📊 Pink Analytics & Contribution Graph
+
+<div align="center">
+
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=palakkmishra2006-byte&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakkmishra2006-byte&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=palakkmishra2006-byte&theme=radical&hide_border=true" alt="GitHub Streak" />
+
+  <br/><br/>
+
+  <!-- Flourishing Pink Area Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=palakkmishra2006-byte&bg_color=0d1117&color=ff758f&line=ff2e93&point=ffffff&area=true&area_color=ff2e93&hide_border=true" alt="Pink Contribution Graph" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="Pink Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+## 💌 Let's Connect
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/palak-mishra-4ab54b379">
+    <img src="https://img.shields.io/badge/LinkedIn-FF2E93?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/palakkmishra2006-byte">
+    <img src="https://img.shields.io/badge/GitHub-C9184A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:palakkmishra2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-FF758F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <br/><br/>
+
+  **See you in the next commit 🌸**
+
+  <br/>
+
+  <!-- Matching Pink & Rose Footer Wave -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF758F,35:FF2E93,75:C9184A,100:590D22&height=130&section=footer" width="100%" alt="Flourishing Pink Footer" />
+
+</div>
 
 ### `>_ COMPETITIONS & ACHIEVEMENTS`
 
