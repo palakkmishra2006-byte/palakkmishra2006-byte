@@ -81,12 +81,17 @@
   <!-- 1i-k. Profile Views, Followers, Stars -->
  
 </div>
+## 🐍 Contribution Snake
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</picture>
 
 </div>
----
 
 ## 👨‍💻 About Me
 
