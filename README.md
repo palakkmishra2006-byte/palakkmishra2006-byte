@@ -145,6 +145,15 @@ I am an undergraduate student pursuing **B.Tech in Computer Science & Engineerin
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="Pink Contribution Snake" width="100%" />
+
+</div>
+
+---
 
 
 
@@ -265,66 +274,12 @@ I am an undergraduate student pursuing **B.Tech in Computer Science & Engineerin
 
 ---
 
-## 📌 Featured Projects[cite: 2]
 
-<details>
-<summary><b>01. Drone Detection & Classification System</b> — <i>Low-cost identification & hardware tracking framework</i></summary>
-
-<br/>
-
-### Overview
-A hardware-integrated drone detection and classification system prototype engineered to identify domestic registered drones, foreign drones, and illegal or unregistered airborne devices in restricted airspaces using RF simulation and sensor arrays.
-
-| Stack | Scale | Performance | Security | Impact |
-| :--- | :--- | :--- | :--- | :--- |
-| Python, OpenCV, Embedded C++, PyTorch | Real-Time Telemetry | < 50ms Detection Latency | Encrypted Hardware Channel | Airspace Surveillance |
-
-**Repository**: [`drone-detection-system`](https://github.com/palakkmishra2006-byte)[cite: 3]
-
-#### Technical Highlights
-- Developed real-time object classification and sensor data pipeline targeting low-power microcontrollers and edge platforms.
-- Achieved high confidence scoring across registered versus non-registered spectral signatures.
-</details>
-
-<br/>
-
-<details>
-<summary><b>02. Data-Shadow</b> — <i>Cybersecurity privacy engine utilizing differential privacy</i></summary>
-
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
-
-</div>
 
 ---
 
 <br/>
 
-### Overview
-Data-Shadow is a cybersecurity tool designed to defend user web traffic against invasive fingerprinting and telemetry tracking by applying Laplace and Gaussian differential privacy noise injection along with data poisoning algorithms.
-
-| Stack | Scale | Performance | Security | Impact |
-| :--- | :--- | :--- | :--- | :--- |
-| Python, Scikit-Learn, Privacy Math | Multi-Browser Client | Zero Execution Overhead | Differential Privacy Compliance | Anti-Tracking Neutralization |
-
-**Repository**: [`data-shadow-privacy`](https://github.com/palakkmishra2006-byte)[cite: 3]
-
-#### Technical Highlights
-- Built noise-calibration engine injecting mathematical noise into telemetry streams without breaking core web functionality.
-- Successfully scrambled target trackers during competitive evaluation, maintaining complete user anonymity.
-</details>
-
-<br/>
-
-<details>
-<summary><b>03. AG Agent</b> — <i>Voice-controlled Android automation system with stealth analytics</i></summary>
-
-<br/>
-
-### Overview
-A modular voice-controlled Android smartphone automation system featuring custom ADB integration, automated app runtime management, and a background intruder detection module with stealth photo capture capabilities.
 
 | Stack | Scale | Performance | Security | Impact |
 | :--- | :--- | :--- | :--- | :--- |
@@ -332,12 +287,11 @@ A modular voice-controlled Android smartphone automation system featuring custom
 
 **Repository**: [`ag-agent-android`](https://github.com/palakkmishra2006-byte)[cite: 3]
 
----
-
----
-
-
-</div>
+#### Technical Highlights
+- Direct low-level ADB bridging allowing voice command mapping to native Android kernel triggers.
+- Built-in fail-safe security protocol for unauthorized access logs.
+</details>
+--
 
 
 
@@ -366,7 +320,6 @@ A modular voice-controlled Android smartphone automation system featuring custom
 
 
 --- This is my current README file. Now make all the text with pink and purple theme color. Remove the repeated thing. The text tag colors should be brighten up with the themes and add the details which are in it as it is but just change the theme.
-
 
 
 
