@@ -1,236 +1,91 @@
 <div align="center">
 
- 
+  <!-- Dark Violet & Blue Gradient Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CC9F0,35:4361EE,70:7209B7,100:240046&height=205&section=header&text=Shivam%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%2FML%20Developer%20%7C%20Vibe%20App%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Shivam Singh Header Banner" />
 
-  <!-- Animated Typing Banner in Vibrant Pink -->
+  <br/>
+
+  <!-- Typing SVG Animation in Violet & Blue -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D94&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Palak+Mishra+%F0%9F%8C%B8;Building+AI%2FML%2C+Vision+%26+Privacy+Systems;Technical+Head+%40+Innosphere+%7C+Co-Founder+%40+Cyrus;Open+to+Remote+AI+%26+Software+Internships" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9D4EDD&center=true&vCenter=true&width=680&lines=Hey+there%2C+I'm+Shivam+Singh+%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%9C;Cybersecurity+%26+AI%2FML+Developer;Building+Kavach%2C+Data+Shadow+%26+Collab+Apps;40%2B+Hackathons+%7C+Robo+Sprint+Winner+%7C+Tech+Expo+1st+Runner-Up" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
-  <!-- Pink & Rose Badges -->
+  <!-- Academic Badges (Violet & Blue) -->
   <a href="https://bbdu.ac.in/">
-    <img src="https://img.shields.io/badge/B.Tech%20CSE%20(AI)-BBDU%2C%20Lucknow-FF2E93?style=for-the-badge&logo=google-scholar&logoColor=white" alt="BBDU CSE AI" />
+    <img src="https://img.shields.io/badge/Degree-B.Tech%20CSE%20(AI)-4361EE?style=for-the-badge&logo=academicons&logoColor=white" alt="Degree Badge" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20Software-FF4D94?style=for-the-badge&logo=python&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/Remote%20Internships-Open-C9184A?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Internships" />
+  <a href="https://bbdu.ac.in/">
+    <img src="https://img.shields.io/badge/Institution-Babu%20Banarasi%20Das%20University-7209B7?style=for-the-badge&logo=google-classroom&logoColor=white" alt="University Badge" />
+  </a>
+
+  <br/>
+
+  <!-- Location Badge -->
+  <img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-3A0CA3?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location Badge" />
 
   <br/><br/>
 
-  <!-- Pink Stats Counters -->
-  <img src="https://komarev.com/ghpvc/?username=palakkmishra2006-byte&color=ff4d94&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/palakkmishra2006-byte?style=flat-square&color=ff2e93&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
+  <!-- Social Media Buttons (Violet & Blue) -->
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-4361EE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Button" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Follow-240046?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Button" />
+  </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-7209B7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Button" />
+  </a>
+
+  <br/>
+  <sub>LinkedIn Profile: <code>YOUR_LINKEDIN_URL</code></sub>
 
 </div>
 
 ---
 
-## 🌸 About Me
+## 🛡️ About Me
 
-I am an undergraduate student pursuing **B.Tech in Computer Science & Engineering (Artificial Intelligence)** at **Babu Banarasi Das University, Lucknow**. I enjoy turning ideas into practical software, computer vision workflows, and privacy-aware tools with clean engineering and creative polish.
+I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and rapid application engineering. I build defensive security tools, privacy-preserving systems, creator-brand collaboration apps, and interactive computer vision/3D prototypes while actively competing in hackathons and technical challenges.
 
-- 🧠 **AI, ML & Computer Vision:** Python, PyTorch, TensorFlow, Keras, Scikit-Learn, OpenCV, MediaPipe, NumPy, Pandas, Seaborn.
-- 💻 **Software & Web Craft:** C, SQL, HTML, CSS, JavaScript, and interactive UI/3D experiments.
-- 🌱 **Leadership & Community:** **Technical Head** at **Innosphere Student Forum** (BBDU) and **Co-Founder** at **Cyrus Learning Hub**.
-- 🚀 **Currently Seeking:** Remote internships in **AI** and **Software Development**.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=py,c,js,html,css,mysql,sqlite,git,github,vscode,figma&theme=dark" alt="Tech Stack" />
-
-</div>
+- 🔐 **Cybersecurity & Defense:** Passionate about system protection, privacy engineering, threat awareness, and resilient software design.
+- 🤖 **AI, ML & Vision:** Developing intelligent models, computer vision pipelines, and applied automation tools.
+- ⚡ **Rapid App Development:** Building vibe-coded and full-featured applications—including creator-brand collaboration platforms—alongside hands-on creative prototypes.
+- 🚀 **Community & Hackathons:** Active startup committee tech member and frequent hackathon builder with **40+ hackathon participations**.
 
 ---
 
-## ✨ Featured Projects
+## 🚀 Featured & Minor Projects
 
-<details>
-<summary><b>01. AG Agent</b> — <i>Voice-controlled Android assistant & phone monitoring utility</i></summary>
+### Major Projects
+- **Kavach:** Security and protection-focused system engineered to safeguard users and digital environments against threats.
+- **Data Shadow:** Privacy and data-protection project built with protection mechanisms aligned with Kavach to defend sensitive data and reduce unauthorized exposure.
+- **Creator–Brand Collab App (Vibe App Development):** Application built through vibe app development to help influencers connect and collaborate with smaller brands to grow reach and partnership opportunities.
 
-<br/>
-
-| Stack | Core Capabilities | Highlights |
-| :--- | :--- | :--- |
-| Python, ADB, Speech Automation | Hands-free calling, app control, security alerts | Monitors phone actions and captures intruder-alert screenshots |
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>02. Data-Shadow</b> — <i>Cybersecurity & active data-poisoning privacy project</i></summary>
-
-<br/>
-
-| Stack | Core Capabilities | Highlights |
-| :--- | :--- | :--- |
-| Python, ML & Privacy Techniques | Data piracy & tracking defense | Built to protect sensitive data against unauthorized collection and profiling |
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>03. Kavach Edge & Jugaad Hub</b> — <i>Edge resilience & local service connection</i></summary>
-
-<br/>
-
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| **Kavach Edge** | Edge / Applied Tech | Built as part of a broader portfolio of 20+ practical and experimental builds |
-| **Jugaad Hub** | Local Service Platform | Connects people locally to offer and access everyday services smoothly |
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>04. AI Debate Coach, Finance Dashboard & Interactive Prototypes</b></summary>
-
-<br/>
-
-| Project | What It Does |
-| :--- | :--- |
-| **AI Debate Coach** | Conversational agent offering real-time argumentative feedback |
-| **Finance Dashboard** | Tracks transactions with an inbuilt calculator and visual expense/investment charts |
-| **3D Heart Calculator & Virtual Drum** | Creative interactive & visual prototypes |
-
-</details>
+### Minor Projects
+- **Face Mesh:** Real-time facial landmark and mesh tracking prototype.
+- **3D Transition:** Smooth interactive 3D visual transition and motion experiment.
+- **Virtual Drums:** Interactive virtual drum kit built for real-time play and creative experimentation.
 
 ---
 
 ## 💼 Leadership & Experience
 
-- **Technical Head** — **Innosphere Student Forum**, Babu Banarasi Das University
-- **Co-Founder** — **Cyrus Learning Hub** (collaborative peer-learning & skill-building student community)
-- **Event Organizing Lead** — Lead organizer across **4+ university events**, including **Innvedx**, **Kalpanthon 2.0**, and **Tech Expo**
+- **Tech Member — Startup Committee**
+  - Collaborating on technical execution, product/project builds, and hands-on engineering initiatives within the startup committee.
+  - Participating actively in hackathons, prototyping sessions, and collaborative technical problem-solving.
 
 ---
 
-## 🏆 Highlights & Problem Solving
+## 🏆 Highlights & Achievements
 
-| Milestone | Details |
-| :--- | :--- |
-| 🏆 **HackBio 2026 Winner** | Winner at HackBio 2026 (IIT Mandi) |
-| 🥈 **TECH EXPO 2026 (1st Runner-Up)** | Secured 1st Runner-Up at BBDU Tech Expo 2026 |
-| 🎯 **ETGen Hackathon 2026** | Semi-finalist |
-| ⚡ **20+ Hackathons & 20+ Certifications** | Active participant across hackathons and technical certifications |
-| 💻 **Competitive Coding** | **100+ problems** on LeetCode, **~150-day streak** on CodeSignal, consistent practice on GeeksforGeeks & Unstop |
-
----
-
-## 📊 Pink Analytics & Contribution Graph
-
-<div align="center">
-
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=palakkmishra2006-byte&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakkmishra2006-byte&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=palakkmishra2006-byte&theme=radical&hide_border=true" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <!-- Flourishing Pink Area Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=palakkmishra2006-byte&bg_color=0d1117&color=ff758f&line=ff2e93&point=ffffff&area=true&area_color=ff2e93&hide_border=true" alt="Pink Contribution Graph" width="100%" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="Pink Contribution Snake" width="100%" />
-
-</div>
-
----
-
-
-
-  <!-- Matching Pink & Rose Footer Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF758F,35:FF2E93,75:C9184A,100:590D22&height=130&section=footer" width="100%" alt="Flourishing Pink Footer" />
-
-</div>
-
-### `>_ COMPETITIONS & ACHIEVEMENTS`
-
-| Competition / Event | Role / Achievement | Context |
+| Highlight | Event / Platform | Details |
 | :--- | :--- | :--- |
-| 🏆 IIT Mandi Hackathon hackbio2026 | Winner | Technical Hackathon |
-| 🥈 Tech Expo | 1st Runner-Up | Project Exhibition |
-| 🚀 ET Gen Hackathon | Semi-Finalist | National Hackathon |
-| 💻 BBD University Hackathon | Organizing Team Member | Event Management |
-| TECHNICAL HEAD BBD | INNOSPHERE STUDENT FORUM BBD| LEADERSHIP|
-| 🎯 **National Semi-Finalist** | ETGen Hackathon 2026 | Reached top tier competitive evaluation in national engineering challenge. |
-| 🔥 **130+ Day Coding Streak** | CodeSignal,Leetcode & Unstop | Demonstrated relentless
-
-
----
-
-### `>_ TECH STACK`
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00FF00?style=flat-square&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Python-1A1A1A?style=flat-square&logo=python&logoColor=00FF00" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Git-00FF00?style=flat-square&logo=git&logoColor=black" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
-<div align="center">
-
-  <
- 
-
-  <!-- Social Buttons (Without Portfolio) -->
-  <a href="https://linkedin.com/in/palakkmishra2006-byte">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Button" />
-    https://www.linkedin.com/in/palak-mishra-4ab54b379
-  </n>
-
-  
-  <a href="mailto:palakkmishra2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Button" />
-  </n>
-
-  
-  <a href="https://github.com/palakkmishra2006-byte">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Button" />
-  </n>
-
-  <br/><br/>
-
-  <!-- 1i-k. Profile Views, Followers, Stars -->
- 
-</div>
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</picture>
-
-</div>
-
+| 🥈 **1st Runner-Up** | BBDU Tech Expo 2026 | Secured 1st Runner-Up at the BBDU Tech Expo 2026 |
+| 🥇 **Winner** | Robo Sprint (BBD University) | Won Robo Sprint at BBD University |
+| ⚡ **40+ Hackathon Participations** | Hackathons & Challenges | 40+ hackathon participations as an active participant and builder |
+| 💻 **Problem Solving** | LeetCode & GeeksforGeeks | Consistent algorithmic and data structures problem solving across LeetCode and GeeksforGeeks |
 
 ---
 
@@ -240,12 +95,12 @@ I am an undergraduate student pursuing **B.Tech in Computer Science & Engineerin
 
 ### Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,cs,html,css,sql&theme=pink" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,cs,html,css,sql&theme=dark" alt="Languages" />
 </p>
 
 ### Frontend Development
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,threejs,bootstrap,tailwind,figma&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,threejs,bootstrap,tailwind,figma&theme=dark" alt="Frontend Development" />
 </p>
 
 ### Backend & Databases
@@ -255,158 +110,77 @@ I am an undergraduate student pursuing **B.Tech in Computer Science & Engineerin
 
 ### Cloud, DevOps & Developer Tooling
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,androidstudio,linux&theme=dark" alt="Cloud, DevOps and Tooling" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,androidstudio,linux&theme=dark" alt="Cloud, DevOps and Developer Tooling" />
 </p>
 
 </div>
 
 ---
 
-## 🤖 AI / ML Expertise[cite: 2]
+## 🤖 AI / ML & 🛡️ Cybersecurity Expertise
 
 | Domain | Proficiency | Core Frameworks & Tools | Details |
 | :--- | :---: | :--- | :--- |
 | **Supervised Learning** | `Advanced` | Scikit-Learn, Pandas, NumPy | Predictive models, classification trees, regression analysis, model tuning |
 | **Deep Learning** | `Intermediate` | PyTorch, TensorFlow, Keras | Multi-layer perceptrons, neural network execution, hyperparameter optimization |
-| **Computer Vision** | `Advanced` | OpenCV, MediaPipe | Real-time object tracking, feature extraction, frame analytics |
+| **Computer Vision** | `Advanced` | OpenCV, MediaPipe, Face Mesh | Real-time facial/object tracking, feature extraction, frame analytics |
 | **Generative AI & RAG** | `Intermediate` | LangChain, RAG Pipelines | Retrieval-Augmented Generation, vector embeddings, contextual AI systems |
-| **Privacy & Security AI** | `Advanced` | Differential Privacy Algorithms | Laplace/Gaussian noise injection, data poisoning defense, tracking mitigation |
+| **Cybersecurity & Privacy Defense** | `Advanced` | Threat Mitigation, Data Protection, Kavach & Data Shadow Architecture | Defending data integrity, reducing tracking/exposure risk, security-minded application design |
 
 ---
 
-## 📌 Featured Projects[cite: 2]
-
-<details>
-<summary><b>01. Drone Detection & Classification System</b> — <i>Low-cost identification & hardware tracking framework</i></summary>
-
-<br/>
-
-### Overview
-A hardware-integrated drone detection and classification system prototype engineered to identify domestic registered drones, foreign drones, and illegal or unregistered airborne devices in restricted airspaces using RF simulation and sensor arrays.
-
-| Stack | Scale | Performance | Security | Impact |
-| :--- | :--- | :--- | :--- | :--- |
-| Python, OpenCV, Embedded C++, PyTorch | Real-Time Telemetry | < 50ms Detection Latency | Encrypted Hardware Channel | Airspace Surveillance |
-
-**Repository**: [`drone-detection-system`](https://github.com/palakkmishra2006-byte)[cite: 3]
-
-#### Technical Highlights
-- Developed real-time object classification and sensor data pipeline targeting low-power microcontrollers and edge platforms.
-- Achieved high confidence scoring across registered versus non-registered spectral signatures.
-</details>
-
-<br/>
-
-<details>
-<summary><b>02. Data-Shadow</b> — <i>Cybersecurity privacy engine utilizing differential privacy</i></summary>
-
+## 📊 Dark Violet & Blue Contribution Graphs
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
+  <!-- Dark Violet & Blue Contribution Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=090814&color=9d4edd&line=4cc9f0&point=e0aaff&area=true&area_color=4361ee&hide_border=true" alt="Dark Violet and Blue GitHub Contribution Graph" width="100%" />
+
+  <br/><br/>
+
+  <!-- GitHub Stats & Top Languages (Dark Violet & Blue Palette) -->
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=090814&title_color=9d4edd&icon_color=4cc9f0&text_color=e2e8f0&ring_color=7209b7&hide_border=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=090814&title_color=9d4edd&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
+
+  <br/><br/>
+
+  <!-- Live Dark Violet & Blue GitHub Badges (Always Available) -->
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=7209b7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=4361ee&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=5a189a&label=STARS" alt="Stars" />
+  <img src="https://img.shields.io/github/commit-activity/y/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME?style=for-the-badge&color=3a0ca3&label=COMMIT+ACTIVITY" alt="Commit Activity" />
 
 </div>
 
 ---
 
-<br/>
-
-### Overview
-Data-Shadow is a cybersecurity tool designed to defend user web traffic against invasive fingerprinting and telemetry tracking by applying Laplace and Gaussian differential privacy noise injection along with data poisoning algorithms.
-
-| Stack | Scale | Performance | Security | Impact |
-| :--- | :--- | :--- | :--- | :--- |
-| Python, Scikit-Learn, Privacy Math | Multi-Browser Client | Zero Execution Overhead | Differential Privacy Compliance | Anti-Tracking Neutralization |
-
-**Repository**: [`data-shadow-privacy`](https://github.com/palakkmishra2006-byte)[cite: 3]
-
-#### Technical Highlights
-- Built noise-calibration engine injecting mathematical noise into telemetry streams without breaking core web functionality.
-- Successfully scrambled target trackers during competitive evaluation, maintaining complete user anonymity.
-</details>
-
-<br/>
-
-<details>
-<summary><b>03. AG Agent</b> — <i>Voice-controlled Android automation system with stealth analytics</i></summary>
-
-<br/>
-
-### Overview
-A modular voice-controlled Android smartphone automation system featuring custom ADB integration, automated app runtime management, and a background intruder detection module with stealth photo capture capabilities.
-
-| Stack | Scale | Performance | Security | Impact |
-| :--- | :--- | :--- | :--- | :--- |
-| Python, ADB Protocol, SpeechRecognition | Local OS Control | Near-Instant Execution | Stealth Intruder Capture | Hands-free OS Automation |
-
-**Repository**: [`ag-agent-android`](https://github.com/palakkmishra2006-byte)[cite: 3]
-
-#### Technical Highlights
-- Direct low-level ADB bridging allowing voice command mapping to native Android kernel triggers.
-- Built-in fail-safe security protocol for unauthorized access logs.
-</details>
-
----
-
-## 💼 Work & Leadership Experience[cite: 3]
-
-### **Technical Head** | Team Innosphere (SOE Student Forum)
-*Babu Banarasi Das University, Lucknow*[cite: 3] | **Oct 2026 – Present**
-- Lead tech event execution, system integrations, digital asset design, and organizational governance for student initiatives.
-- Architected digital media assets, web infrastructure, and managed event hardware deployment for official university speaker sessions.
-
-### **Co-Founder & Technical Lead** | Cyrus Learning Hub
-*Babu Banarasi Das University*[cite: 3] | **Aug 2026 – Present**
-- Established a student-led initiative delivering hands-on technical workshops, peer-to-peer programming cohorts, and hackathon training modules.
-- Managed technical curriculum design across algorithm solving, competitive programming, and web development.
-
-### **Internshala Student Partner (ISP)** | Internshala
-*Remote / University Campus* | **Jun 2026 – Present**[cite: 3]
-- Promoted technical skill acquisition programs, internships, and career readiness events across university networks.
-
----
-
-## 🏆 Achievements & Recognitions[cite: 3]
-
-<div align="center">
-
-| Recognition | Event / Hosting Body | Details |
-| :---: | :---: | :--- |
-| 🥇 **1st Place Winner** | HackBio 2026 (IIT Mandi) | Awarded overall top position for engineering innovative technical solution. |
-| 🥈 **1st Runner-Up** | University Tech Expo 2026 (BBDU) | Recognized for excellence in hardware/software prototype design. |
-| 🎯 **National Semi-Finalist** | ETGen Hackathon 2026 | Reached top tier competitive evaluation in national engineering challenge. |
-| 🔥 **130+ Day Coding Streak** | CodeSignal & Unstop | Demonstrated relentless algorithmic problem solving and daily practice. |
-
-</div>
-
-
-
----
-
-## 🧩 Coding Profiles[cite: 3]
+## 🧩 Tech Highlights & Coding Profiles
 
 <div align="center">
 
 <a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-Problem_Solving-4361EE?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
 </a>
 <a href="https://www.geeksforgeeks.org/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+  <img src="https://img.shields.io/badge/GeeksforGeeks-DSA_&_Practice-7209B7?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
 </a>
 <a href="https://unstop.com/">
-  <img src="https://img.shields.io/badge/Unstop-003366?style=for-the-badge&logo=unstop&logoColor=white" alt="Unstop" />
+  <img src="https://img.shields.io/badge/Unstop-Hackathons_&_Competitions-3A0CA3?style=for-the-badge&logo=unstop&logoColor=white" alt="Unstop" />
 </a>
-<a href="https://codesignal.com/">
-  <img src="https://img.shields.io/badge/CodeSignal-2465E1?style=for-the-badge&logo=codesignal&logoColor=white" alt="CodeSignal" />
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img src="https://img.shields.io/badge/Cybersecurity_&_Projects-40+_Hackathons-240046?style=for-the-badge&logo=shield&logoColor=white" alt="Cybersecurity and Hackathon Highlights" />
 </a>
 
 </div>
 
 ---
 
+<div align="center">
 
---- This is my current README file. Now make all the text with pink and purple theme color. Remove the repeated thing. The text tag colors should be brighten up with the themes and add the details which are in it as it is but just change the theme.
+  <!-- Matching Dark Violet & Blue Footer Wave -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CC9F0,35:4361EE,70:7209B7,100:240046&height=130&section=footer" width="100%" alt="Shivam Singh Footer Banner" />
 
+</div>
 
 
 
