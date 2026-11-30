@@ -180,3 +180,11 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 
 </div>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Shivam Singh Contribution Snake" width="100%" />
+
+</div>
+
