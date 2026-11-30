@@ -81,7 +81,11 @@
   <!-- 1i-k. Profile Views, Followers, Stars -->
  
 </div>
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+
+</div>
 ---
 
 ## 👨‍💻 About Me
