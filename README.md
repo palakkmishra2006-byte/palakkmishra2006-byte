@@ -158,25 +158,7 @@ I am an undergraduate student pursuing **B.Tech in Computer Science & Engineerin
 
 ---
 
-## 💌 Let's Connect
 
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/palak-mishra-4ab54b379">
-    <img src="https://img.shields.io/badge/LinkedIn-FF2E93?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/palakkmishra2006-byte">
-    <img src="https://img.shields.io/badge/GitHub-C9184A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:palakkmishra2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF758F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-
-  <br/><br/>
-
-  **See you in the next commit 🌸**
-
-  <br/>
 
   <!-- Matching Pink & Rose Footer Wave -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF758F,35:FF2E93,75:C9184A,100:590D22&height=130&section=footer" width="100%" alt="Flourishing Pink Footer" />
