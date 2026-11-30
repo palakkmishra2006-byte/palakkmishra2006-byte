@@ -1,9 +1,6 @@
-<div align="center">
 
-  <!-- Flourishing Pink & Rose Gradient Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF758F,35:FF2E93,75:C9184A,100:590D22&height=200&section=header&text=Palak%20Mishra&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20(AI)%20%7C%20AI%2FML%20%26%20Software%20Developer%20%7C%20Technical%20Head&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Flourishing Pink Header" />
 
-  <br/>
+ 
 
   <!-- Animated Typing Banner in Vibrant Pink -->
   <a href="https://git.io/typing-svg">
