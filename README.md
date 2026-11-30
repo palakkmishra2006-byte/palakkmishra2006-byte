@@ -1,28 +1,24 @@
 <div align="center">
 
-  <!-- Blue & Violet Gradient Header -->
+  <!-- Blue & Violet Gradient Header (No Red/Pink) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CC9F0,35:4361EE,70:7209B7,100:240046&height=205&section=header&text=Shivam%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%2FML%20Developer%20%7C%20Vibe%20App%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Shivam Singh Header Banner" />
 
   <br/>
 
-  <!-- Typing SVG Animation in Blue & Violet -->
+  <!-- Typing SVG Animation (Blue & Violet) -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4CC9F0&center=true&vCenter=true&width=680&lines=Hey+there%2C+I'm+Shivam+Singh+%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%9C;Cybersecurity+%26+AI%2FML+Developer;Building+Kavach%2C+Data+Shadow+%26+Collab+Apps;40%2B+Hackathons+%7C+Robo+Sprint+Winner+%7C+Tech+Expo+1st+Runner-Up" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
-  <!-- Academic Badges (Blue & Violet) -->
+  <!-- Academic & Location Badges (Blue & Violet) -->
   <a href="https://bbdu.ac.in/">
     <img src="https://img.shields.io/badge/Degree-B.Tech%20CSE%20(AI)-4361EE?style=for-the-badge&logo=academicons&logoColor=white" alt="Degree Badge" />
   </a>
   <a href="https://bbdu.ac.in/">
     <img src="https://img.shields.io/badge/Institution-Babu%20Banarasi%20Das%20University-7209B7?style=for-the-badge&logo=google-classroom&logoColor=white" alt="University Badge" />
   </a>
-
-  <br/>
-
-  <!-- Location Badge -->
   <img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-3A0CA3?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location Badge" />
 
   <br/><br/>
@@ -32,7 +28,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-4361EE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Button" />
   </a>
   <a href="https://github.com/somvanshisivam123-gif">
-    <img src="https://img.shields.io/badge/GitHub-Follow-240046?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Button" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-240046?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Button" />
   </a>
   <a href="mailto:your.email@example.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-7209B7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Button" />
@@ -129,43 +125,24 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 
 ---
 
-## 📊 Circular Streak & Commit Rings + Git Activity
+## 📊 Commit Streak & Total Commits Overview
 
 <div align="center">
 
-  <!-- Circular Progress Rings (Save these two SVGs in your repo under assets/ and update the numbers/stroke-dashoffset as needed) -->
-  <img src="https://raw.githubusercontent.com/somvanshisivam123-gif/somvanshisivam123-gif/main/assets/streak-ring.svg" width="240" alt="Days of Commit Streak Circular Ring" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/somvanshisivam123-gif/somvanshisivam123-gif/main/assets/commits-ring.svg" width="240" alt="Total Commits Till Now Circular Ring" />
-
-  <br/><br/>
-
-  <!-- GitHub Activity Graph (Blue & Violet Theme) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=somvanshisivam123-gif&bg_color=090814&color=4cc9f0&line=7209b7&point=9d4edd&area=true&area_color=4361ee&hide_border=true" alt="Shivam Singh Git Activity Graph" width="100%" />
-
-  <br/><br/>
-
-  <!-- Reliable Profile & Commit Counters (Blue & Violet) -->
-  <img src="https://komarev.com/ghpvc/?username=somvanshisivam123-gif&color=7209b7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/somvanshisivam123-gif?style=for-the-badge&color=4361ee&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/somvanshisivam123-gif?style=for-the-badge&color=3a0ca3&label=STARS" alt="Stars" />
-  <img src="https://img.shields.io/github/commit-activity/y/somvanshisivam123-gif/somvanshisivam123-gif?style=for-the-badge&color=240046&label=COMMIT+ACTIVITY" alt="Commit Activity" />
+  <!-- Blue & Violet Streak and Commit Summary Badges -->
+  <img src="https://img.shields.io/badge/Commit_Streak-Active_Daily_Builder-4361EE?style=for-the-badge&logo=githubactions&logoColor=white" alt="Commit Streak" />
+  <img src="https://img.shields.io/badge/Total_Commits-Continuous_Development-7209B7?style=for-the-badge&logo=git&logoColor=white" alt="Total Commits" />
+  <img src="https://img.shields.io/badge/Hackathons-40+_Participations-3A0CA3?style=for-the-badge&logo=codeforces&logoColor=white" alt="40+ Hackathons" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity_&_AI/ML-4CC9F0?style=for-the-badge&logo=shield&logoColor=black" alt="Cybersecurity & AI/ML" />
 
 </div>
 
----
+<br/>
 
-## 🐍 Contribution Snake (Blue & Violet)
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/somvanshisivam123-gif/somvanshisivam123-gif/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/somvanshisivam123-gif/somvanshisivam123-gif/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/somvanshisivam123-gif/somvanshisivam123-gif/output/github-contribution-grid-snake-dark.svg" alt="Blue and Violet Contribution Snake" width="100%" />
-</picture>
-
-</div>
+| Metric Category | Current Focus | Highlights |
+| :--- | :--- | :--- |
+| 🔵 **Days of Commit Streak** | Consistent daily building & problem solving | Active across LeetCode, GeeksforGeeks, hackathons, and project commits |
+| 🟣 **Total Commits Till Now** | Multi-project & rapid prototyping history | Kavach, Data Shadow, Creator–Brand Collab App, Face Mesh, 3D Transition, Virtual Drums |
 
 ---
 
@@ -192,7 +169,7 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 
 <div align="center">
 
-  <!-- Matching Blue & Violet Footer Wave -->
+  <!-- Matching Blue & Violet Footer Wave (No Red/Pink) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CC9F0,35:4361EE,70:7209B7,100:240046&height=130&section=footer" width="100%" alt="Shivam Singh Footer Banner" />
 
 </div>
