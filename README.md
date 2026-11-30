@@ -7,7 +7,7 @@
 
   <!-- Typing SVG Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BBF9&center=true&vCenter=true&width=680&lines=Hey+there%2C+I'm+Shivam+Singh+%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%BB;Cybersecurity+%26+AI%2FML+Developer;Building+Kavach%2C+Data+Shadow+%26+Collab+Apps;40%2B+Hackathons+%7C+Robo+Sprint+Winner+%7C+Tech+Expo+1st+Runner-Up" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5D4&center=true&vCenter=true&width=680&lines=Hey+there%2C+I'm+Shivam+Singh+%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%BB;Cybersecurity+%26+AI%2FML+Developer;Building+Kavach%2C+Data+Shadow+%26+Collab+Apps;40%2B+Hackathons+%7C+Robo+Sprint+Winner+%7C+Tech+Expo+1st+Runner-Up" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -129,38 +129,25 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 
 ---
 
-## 🔒 Security Details & Defensive Engineering
-
-| Security Pillar | Focus Area | Implementation & Practice |
-| :--- | :--- | :--- |
-| 🛡️ **Threat & Exposure Protection** | **Kavach Architecture** | Designing defensive guardrails to protect digital assets, workflows, and users against unauthorized access and risks |
-| 🕵️‍♂️ **Data Privacy & Anti-Tracking** | **Data Shadow Protection** | Applying privacy-first controls aligned with Kavach to safeguard sensitive data and minimize unwanted data exposure |
-| 🔐 **Secure Development Hygiene** | **Code & Repo Discipline** | Keeping secrets/credentials out of source control, structuring modular components, and validating inputs/workflows |
-| 🧠 **Security-Aware AI & Apps** | **Resilient Systems** | Building AI and application features with reliability, abuse resistance, and safe fallback handling in mind |
-
----
-
-## 📈 Git Activity Graph
+## 📊 GitHub Graphs & Analytics
 
 <div align="center">
 
-  <!-- Git Contribution Activity Graph (Cyan / Blue / Indigo / Violet; No Red/Pink) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=090d16&color=00bbf9&line=4361ee&point=00f5d4&area=true&area_color=3a0ca3&hide_border=true" alt="Shivam Singh Git Activity Graph" width="100%" />
+  <!-- High-Contrast Contribution Activity Graph (Cyan / Blue / Indigo) -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=070b14&color=00f5d4&line=00bbf9&point=ffffff&area=true&area_color=4361ee&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
 
   <br/><br/>
 
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=090d16&title_color=00f5d4&icon_color=00bbf9&text_color=e2e8f0&ring_color=4361ee&hide_border=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
+  <!-- Stats & Top Languages Cards -->
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=070b14&title_color=00f5d4&icon_color=00bbf9&text_color=f1f5f9&ring_color=4361ee&hide_border=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=070b14&title_color=00f5d4&text_color=f1f5f9&hide_border=true" alt="Top Languages" />
+
+  <br/><br/>
+
+  <!-- Contribution Streak Graph -->
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&background=070b14&ring=00bbf9&fire=00f5d4&currStreakLabel=00f5d4&sideNums=f1f5f9&sideLabels=94a3b8&dates=94a3b8&currStreakNum=ffffff&hide_border=true" alt="GitHub Streak Graph" />
 
 </div>
-
----
-
-## ⚡ Engineering & Hackathon Approach
-
-- **Rapid Prototyping to Working Systems:** Taking concepts from idea to functional builds quickly—whether shipping vibe-coded apps or competition prototypes across **40+ hackathons**.
-- **Cross-Domain Problem Solving:** Combining cybersecurity awareness, computer vision/ML, and clean UI/UX to solve practical problems under real constraints.
-- **Team & Committee Execution:** Collaborating with peers in startup committee builds, technical sprints, and multi-disciplinary teams.
 
 ---
 
@@ -189,20 +176,7 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-  <!-- Matching Footer Wave (Cyan -> Blue -> Indigo -> Violet; No Red/Pink) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,35:00BBF9,70:4361EE,100:5A189A&height=130&section=footer" width="100%" alt="Shivam Singh Footer Banner" />
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Shivam Singh Contribution Snake" width="100%" />
 
 </div>
 
