@@ -198,32 +198,8 @@ I am an undergraduate student pursuing **B.Tech in Computer Science & Engineerin
 </p>
 <div align="center">
 
-  <!-- 1a. Capsule Render Wave Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7z00ff&height=200&section=header&text=Palak%20Mishra&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header Banner" />
-
-  <br/>
-
-  <!-- 1b. Typing SVG Animation -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+AI%2FML+Developer;B.Tech+CSE+(AI)+%40+BBDU;Technical+Head+%40+Team+Innosphere;Open+Source+%26+Competitive+Programmer" alt="Typing SVG" />
-  </a>
-
-  <br/><br/>
-
-  <!-- 1c. Academic Badges -->
-  <a href="https://bbdu.ac.in/">
-    <img src="https://img.shields.io/badge/Degree-B.Tech%20CSE%20(AI)-7B2CBF?style=for-the-badge&logo=academicons&logoColor=white" alt="Academic Badge" />
-  </a>
-  <a href="https://bbdu.ac.in/">
-    <img src="https://img.shields.io/badge/Institution-Babu%20Banarasi%20Das%20University-5A189A?style=for-the-badge&logo=google-classroom&logoColor=white" alt="University Badge" />
-  </a>
-
-  <br/>
-
-  <!-- 1d. Location Badge -->
-  <img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-3C096C?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location Badge" />
-
-  <br/><br/>
+  <
+ 
 
   <!-- Social Buttons (Without Portfolio) -->
   <a href="https://linkedin.com/in/palakkmishra2006-byte">
