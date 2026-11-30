@@ -7,7 +7,7 @@
 
   <!-- Typing SVG Animation (Blue & Violet) -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4CC9F0&center=true&vCenter=true&width=680&lines=Hey+there%2C+I'm+Shivam+Singh+%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%9C;Cybersecurity+%26+AI%2FML+Developer;Building+Kavach%2C+Data+Shadow+%26+Collab+Apps;40%2B+Hackathons+%7C+Robo+Sprint+Winner+%7C+Tech+Expo+1st+Runner-Up" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4CC9F0&center=true&vCenter=true&width=680&lines=Hey+there%2C+I'm+Shivam+Singh+%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%BB;Cybersecurity+%26+AI%2FML+Developer;Building+Kavach%2C+Data+Shadow+%26+Collab+Apps;40%2B+Hackathons+%7C+Robo+Sprint+Winner+%7C+Tech+Expo+1st+Runner-Up" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -27,7 +27,7 @@
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-4361EE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Button" />
   </a>
-  <a href="https://github.com/somvanshisivam123-gif">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
     <img src="https://img.shields.io/badge/GitHub-Profile-240046?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Button" />
   </a>
   <a href="mailto:your.email@example.com">
@@ -125,6 +125,31 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 
 ---
 
+## 📈 Contribution Graph
+
+<div align="center">
+
+  <!-- Blue & Violet Contribution Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=090814&color=4cc9f0&line=7209b7&point=9d4edd&area=true&area_color=4361ee&hide_border=true" alt="Shivam Singh Contribution Graph" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</picture>
+
+</div>
+
+---
+
 ## 📊 Commit Streak & Total Commits Overview
 
 <div align="center">
@@ -159,7 +184,7 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 <a href="https://unstop.com/">
   <img src="https://img.shields.io/badge/Unstop-Hackathons_&_Competitions-3A0CA3?style=for-the-badge&logo=unstop&logoColor=white" alt="Unstop" />
 </a>
-<a href="https://github.com/somvanshisivam123-gif">
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
   <img src="https://img.shields.io/badge/Cybersecurity_&_Projects-40+_Hackathons-240046?style=for-the-badge&logo=shield&logoColor=white" alt="Cybersecurity and Hackathon Highlights" />
 </a>
 
