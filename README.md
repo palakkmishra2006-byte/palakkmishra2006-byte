@@ -41,7 +41,7 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="Pink Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="green" Contribution Snake" width="100%" />
 
 </div>
 
