@@ -37,15 +37,35 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
   <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
 </p>
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake 🌸💜
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</picture>
+
 </div>
 
+---
+## 🏆 Competitions, Achievements & Highlights 🌸💜
+
+<div align="center">
+
+| Competition / Milestone | Role / Achievement | Context & Details |
+| :---: | :---: | :--- |
+| 🏆 **HackBio 2026 (IIT Mandi)** | 1st Place Winner | Awarded overall top position for engineering an innovative technical solution |
+| 🥈 **University Tech Expo 2026 (BBDU)** | 1st Runner-Up | Recognized for excellence in hardware/software prototype design & project exhibition |
+| 🎯 **ETGen Hackathon 2026** | National Semi-Finalist | Reached top tier competitive evaluation in national engineering challenge |
+| 💻 **BBD University Hackathons & Events** | Organizing Team Lead | Lead organizer across 4+ university events including Innvedx, Kalpanthon 2.0 & Tech Expo |
+| ⚡ **Hackathons & Certifications** | 20+ Hackathons & 20+ Certifications | Active participation across hackathons and technical certifications |
+| 🔥 **Competitive Coding** | 100+ LeetCode & ~150-Day Streak | Solved 100+ problems on LeetCode, ~150-day streak on CodeSignal, consistent practice on GeeksforGeeks & Unstop |
+
+</div>
+
+---
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
@@ -69,7 +89,7 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/palak-mishra-4ab54b379" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:palakkmishra2006@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<p align="center"><sub>Palak Mishra · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=palakkmishra2006-byte">GitSkins</a></sub></p>
+<p align="center"><sub>Palak Mishra · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a hrefutm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=palakkmishra2006-byte">GitSkins</a></sub></p>
 ## 🧩 Tech Highlights & Coding Profiles
 
 <div align="center">
