@@ -36,7 +36,10 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
   <img src="https://img.shields.io/github/followers/palakkmishra2006-byte?style=flat-square&color=ff2e93&label=FOLLOWERS" alt="Followers" />
   <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
 </p>
-## 🐍 Contribution Snake
+</div>
+
+<h3>🐍 Contribution Snake</h3>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" />
