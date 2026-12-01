@@ -1,5 +1,16 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Palak Mishra</h1>
+<div align="center">
 
+<!-- Animated Typing Banner in Vibrant Pink -->
+
+<a href="https://git.io/typing-svg">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D94&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Palak+Mishra+%F0%9F%8C%B8;Building+AI%2FML%2C+Vision+%26+Privacy+Systems;Technical+Head+%40+Innosphere+%7C+Co-Founder+%40+Cyrus;Open+to+Remote+AI+%26+Software+Internships" alt="Typing SVG" />
+
+</a>
+
+
+
+<br/><br/>
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
