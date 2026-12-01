@@ -38,15 +38,15 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
 </p>
 </div>
 
-<h3>🐍 Contribution Snake</h3>
+## 🐍 Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-  </picture>
+
+  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="Pink Contribution Snake" width="100%" />
+
 </div>
+
+---
 
 ---
 ## 🏆 Competitions, Achievements & Highlights 🌸💜
