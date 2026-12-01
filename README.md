@@ -1,325 +1,60 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Palak mishra</h1>
 
- 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-  <!-- Animated Typing Banner in Vibrant Pink -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D94&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Palak+Mishra+%F0%9F%8C%B8;Building+AI%2FML%2C+Vision+%26+Privacy+Systems;Technical+Head+%40+Innosphere+%7C+Co-Founder+%40+Cyrus;Open+to+Remote+AI+%26+Software+Internships" alt="Typing SVG" />
-  </a>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-  <br/><br/>
-
-  <!-- Pink & Rose Badges -->
-  <a href="https://bbdu.ac.in/">
-    <img src="https://img.shields.io/badge/B.Tech%20CSE%20(AI)-BBDU%2C%20Lucknow-FF2E93?style=for-the-badge&logo=google-scholar&logoColor=white" alt="BBDU CSE AI" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20Software-FF4D94?style=for-the-badge&logo=python&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/Remote%20Internships-Open-C9184A?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Internships" />
-
-  <br/><br/>
-
-  <!-- Pink Stats Counters -->
-  <img src="https://komarev.com/ghpvc/?username=palakkmishra2006-byte&color=ff4d94&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/palakkmishra2006-byte?style=flat-square&color=ff2e93&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
-
-</div>
-
----
-
-## 🌸 About Me
-
-I am an undergraduate student pursuing **B.Tech in Computer Science & Engineering (Artificial Intelligence)** at **Babu Banarasi Das University, Lucknow**. I enjoy turning ideas into practical software, computer vision workflows, and privacy-aware tools with clean engineering and creative polish.
-
-- 🧠 **AI, ML & Computer Vision:** Python, PyTorch, TensorFlow, Keras, Scikit-Learn, OpenCV, MediaPipe, NumPy, Pandas, Seaborn.
-- 💻 **Software & Web Craft:** C, SQL, HTML, CSS, JavaScript, and interactive UI/3D experiments.
-- 🌱 **Leadership & Community:** **Technical Head** at **Innosphere Student Forum** (BBDU) and **Co-Founder** at **Cyrus Learning Hub**.
-- 🚀 **Currently Seeking:** Remote internships in **AI** and **Software Development**.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=py,c,js,html,css,mysql,sqlite,git,github,vscode,figma&theme=dark" alt="Tech Stack" />
-
-</div>
-
----
-
-## ✨ Featured Projects
-
-<details>
-<summary><b>01. AG Agent</b> — <i>Voice-controlled Android assistant & phone monitoring utility</i></summary>
-
-<br/>
-
-| Stack | Core Capabilities | Highlights |
-| :--- | :--- | :--- |
-| Python, ADB, Speech Automation | Hands-free calling, app control, security alerts | Monitors phone actions and captures intruder-alert screenshots |
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>02. Data-Shadow</b> — <i>Cybersecurity & active data-poisoning privacy project</i></summary>
-
-<br/>
-
-| Stack | Core Capabilities | Highlights |
-| :--- | :--- | :--- |
-| Python, ML & Privacy Techniques | Data piracy & tracking defense | Built to protect sensitive data against unauthorized collection and profiling |
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>03. Kavach Edge & Jugaad Hub</b> — <i>Edge resilience & local service connection</i></summary>
-
-<br/>
-
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| **Kavach Edge** | Edge / Applied Tech | Built as part of a broader portfolio of 20+ practical and experimental builds |
-| **Jugaad Hub** | Local Service Platform | Connects people locally to offer and access everyday services smoothly |
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>04. AI Debate Coach, Finance Dashboard & Interactive Prototypes</b></summary>
-
-<br/>
-
-| Project | What It Does |
-| :--- | :--- |
-| **AI Debate Coach** | Conversational agent offering real-time argumentative feedback |
-| **Finance Dashboard** | Tracks transactions with an inbuilt calculator and visual expense/investment charts |
-| **3D Heart Calculator & Virtual Drum** | Creative interactive & visual prototypes |
-
-</details>
-
----
-
-## 💼 Leadership & Experience
-
-- **Technical Head** — **Innosphere Student Forum**, Babu Banarasi Das University
-- **Co-Founder** — **Cyrus Learning Hub** (collaborative peer-learning & skill-building student community)
-- **Event Organizing Lead** — Lead organizer across **4+ university events**, including **Innvedx**, **Kalpanthon 2.0**, and **Tech Expo**
-
----
-
-## 🏆 Highlights & Problem Solving
-
-| Milestone | Details |
-| :--- | :--- |
-| 🏆 **HackBio 2026 Winner** | Winner at HackBio 2026 (IIT Mandi) |
-| 🥈 **TECH EXPO 2026 (1st Runner-Up)** | Secured 1st Runner-Up at BBDU Tech Expo 2026 |
-| 🎯 **ETGen Hackathon 2026** | Semi-finalist |
-| ⚡ **20+ Hackathons & 20+ Certifications** | Active participant across hackathons and technical certifications |
-| 💻 **Competitive Coding** | **100+ problems** on LeetCode, **~150-day streak** on CodeSignal, consistent practice on GeeksforGeeks & Unstop |
-
----
-
-## 📊 Pink Analytics & Contribution Graph
-
-<div align="center">
-
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=palakkmishra2006-byte&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakkmishra2006-byte&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=palakkmishra2006-byte&theme=radical&hide_border=true" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <!-- Flourishing Pink Area Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=palakkmishra2006-byte&bg_color=0d1117&color=ff758f&line=ff2e93&point=ffffff&area=true&area_color=ff2e93&hide_border=true" alt="Pink Contribution Graph" width="100%" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="Pink Contribution Snake" width="100%" />
-
-</div>
-
----
-
-
-
-  <!-- Matching Pink & Rose Footer Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF758F,35:FF2E93,75:C9184A,100:590D22&height=130&section=footer" width="100%" alt="Flourishing Pink Footer" />
-
-</div>
-
-### `>_ COMPETITIONS & ACHIEVEMENTS`
-
-| Competition / Event | Role / Achievement | Context |
-| :--- | :--- | :--- |
-| 🏆 IIT Mandi Hackathon hackbio2026 | Winner | Technical Hackathon |
-| 🥈 Tech Expo | 1st Runner-Up | Project Exhibition |
-| 🚀 ET Gen Hackathon | Semi-Finalist | National Hackathon |
-| 💻 BBD University Hackathon | Organizing Team Member | Event Management |
-| TECHNICAL HEAD BBD | INNOSPHERE STUDENT FORUM BBD| LEADERSHIP|
-| 🎯 **National Semi-Finalist** | ETGen Hackathon 2026 | Reached top tier competitive evaluation in national engineering challenge. |
-| 🔥 **130+ Day Coding Streak** | CodeSignal,Leetcode & Unstop | Demonstrated relentless
-
-
----
-
-### `>_ TECH STACK`
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00FF00?style=flat-square&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Python-1A1A1A?style=flat-square&logo=python&logoColor=00FF00" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Git-00FF00?style=flat-square&logo=git&logoColor=black" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=palakkmishra2006-byte"><img src="https://www.gitskins.com/api/section/stats?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="palakkmishra2006-byte's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=palakkmishra2006-byte&theme=nightowl&hide_border=true&cache_seconds=86400" alt="palakkmishra2006-byte's GitHub Streak" width="49%" />
 </p>
-<div align="center">
 
-  <
- 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="Palak mishra's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="palakkmishra2006-byte's Activity Graph" />
+</p>
 
-  <!-- Social Buttons (Without Portfolio) -->
-  <a href="https://linkedin.com/in/palakkmishra2006-byte">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Button" />
-    https://www.linkedin.com/in/palak-mishra-4ab54b379
-  </n>
+## 🛠️ Languages & Tools
 
-  
-  <a href="mailto:palakkmishra2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Button" />
-  </n>
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-  
-  <a href="https://github.com/palakkmishra2006-byte">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Button" />
-  </n>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-  <br/><br/>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-  <!-- 1i-k. Profile Views, Followers, Stars -->
- 
-</div>
-## 🐍 Contribution Snake
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=palakkmishra2006-byte&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=palakkmishra2006-byte&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=palakkmishra2006-byte&theme=github-dark&mode=dark" />
 </picture>
 
-</div>
-
-
----
-
-## 🛠️ Tech Stack
-
 <div align="center">
-
-### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,cs,html,css,sql&theme=pink" alt="Languages" />
-</p>
-
-### Frontend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,threejs,bootstrap,tailwind,figma&theme=dark" alt="Frontend" />
-</p>
-
-### Backend & Databases
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,sqlite,postgres,mysql&theme=dark" alt="Backend and Databases" />
-</p>
-
-### Cloud, DevOps & Developer Tooling
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,androidstudio,linux&theme=dark" alt="Cloud, DevOps and Tooling" />
-</p>
-
+  <!---->
 </div>
 
----
-
-## 🤖 AI / ML Expertise[cite: 2]
-
-| Domain | Proficiency | Core Frameworks & Tools | Details |
-| :--- | :---: | :--- | :--- |
-| **Supervised Learning** | `Advanced` | Scikit-Learn, Pandas, NumPy | Predictive models, classification trees, regression analysis, model tuning |
-| **Deep Learning** | `Intermediate` | PyTorch, TensorFlow, Keras | Multi-layer perceptrons, neural network execution, hyperparameter optimization |
-| **Computer Vision** | `Advanced` | OpenCV, MediaPipe | Real-time object tracking, feature extraction, frame analytics |
-| **Generative AI & RAG** | `Intermediate` | LangChain, RAG Pipelines | Retrieval-Augmented Generation, vector embeddings, contextual AI systems |
-| **Privacy & Security AI** | `Advanced` | Differential Privacy Algorithms | Laplace/Gaussian noise injection, data poisoning defense, tracking mitigation |
-
----
-
-
-
----
-
-<br/>
-
-
-| Stack | Scale | Performance | Security | Impact |
-| :--- | :--- | :--- | :--- | :--- |
-| Python, ADB Protocol, SpeechRecognition | Local OS Control | Near-Instant Execution | Stealth Intruder Capture | Hands-free OS Automation |
-
-**Repository**: [`ag-agent-android`](https://github.com/palakkmishra2006-byte)[cite: 3]
-
-#### Technical Highlights
-- Direct low-level ADB bridging allowing voice command mapping to native Android kernel triggers.
-- Built-in fail-safe security protocol for unauthorized access logs.
-</details>
---
-
-
-
----
-
-## 🧩 Coding Profiles[cite: 3]
-
-<div align="center">
-
-<a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-</a>
-<a href="https://www.geeksforgeeks.org/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
-</a>
-<a href="https://unstop.com/">
-  <img src="https://img.shields.io/badge/Unstop-003366?style=for-the-badge&logo=unstop&logoColor=white" alt="Unstop" />
-</a>
-<a href="https://codesignal.com/">
-  <img src="https://img.shields.io/badge/CodeSignal-2465E1?style=for-the-badge&logo=codesignal&logoColor=white" alt="CodeSignal" />
-</a>
-
-</div>
-
----
-
-
---- This is my current README file. Now make all the text with pink and purple theme color. Remove the repeated thing. The text tag colors should be brighten up with the themes and add the details which are in it as it is but just change the theme.
+<p align="center"><sub>Palak mishra · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=palakkmishra2006-byte">GitSkins</a></sub></p>
 
 
 
