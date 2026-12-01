@@ -13,29 +13,29 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
 - 🏆 **Hackathons & Problem Solving:** Winner at **HackBio 2026 (IIT Mandi)**, 1st Runner-Up at **BBDU Tech Expo 2026**, **ETGen Hackathon 2026** semi-finalist, **20+ hackathons & 20+ certifications**, **100+ problems** on LeetCode, and a **~150-day streak** on CodeSignal alongside consistent practice on GeeksforGeeks & Unstop.
 - 🚀 **Currently Seeking:** Remote internships in **AI** and **Software Development**.
 
-## 📊 Git Contributions (Circular & Square Views)
+## 📊 GitHub Stats, Activity & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=palakkmishra2006-byte"><img src="https://www.gitskins.com/api/section/stats?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="palakkmishra2006-byte's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=palakkmishra2006-byte&theme=nightowl&hide_border=true&cache_seconds=86400" alt="palakkmishra2006-byte's GitHub Streak" width="49%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
 
-  <!-- 1. Circular Contribution Ring (stored at assets/contributions-ring.svg) -->
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/assets/contributions-ring.svg" width="240" alt="Circular Git Contributions Ring" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <!-- 2. Square / Grid Contribution Heatmap & Grid -->
-  <img src="https://www.gitskins.com/api/section/heatmap?username=palakkmishra2006-byte&theme=github-dark&mode=dark" height="240" alt="Square Contribution Heatmap" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=palakkmishra2006-byte&bg_color=0d1117&color=ff758f&line=ff2e93&point=ffffff&area=true&area_color=ff2e93&hide_border=true" alt="palakkmishra2006-byte's Contribution Activity Graph" width="100%" />
+</p>
 
-  <br/><br/>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=palakkmishra2006-byte&theme=github-dark&mode=dark" alt="palakkmishra2006-byte's Heatmap" />
+</p>
 
-  <!-- Optional Square/Grid SVG fallback stored at assets/contributions-grid.svg -->
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/main/assets/contributions-grid.svg" width="240" alt="Square Contribution Grid" />
-
-  <br/><br/>
-
-  <!-- Always-working flat/square metric counters -->
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=palakkmishra2006-byte&color=ff4d94&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/palakkmishra2006-byte?style=flat-square&color=c77dff&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=ff2e93&label=STARS" alt="Stars" />
-
-</div>
+  <img src="https://img.shields.io/github/followers/palakkmishra2006-byte?style=flat-square&color=ff2e93&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
+</p>
 
 ## 🐍 Contribution Snake
 
