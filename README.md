@@ -37,14 +37,14 @@ I am **Palak Mishra**, an undergraduate student pursuing **B.Tech in Computer Sc
   <img src="https://img.shields.io/github/stars/palakkmishra2006-byte?style=flat-square&color=c9184a&label=STARS" alt="Stars" />
 </p>
 
-## 🐍 Contribution Snake 🌸💜
+## 🐍 Contribution Snake
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/palakkmishra2006-byte/palakkmishra2006-byte/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </picture>
 
 </div>
